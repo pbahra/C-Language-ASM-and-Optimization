@@ -80,7 +80,7 @@ static void print_hex_line(long offset, const unsigned char *buf, int count)
 /* 
  * hexdump()
  *
- * Memory note: buf is a stack rray that is allocated on entry, freed on
+ * Memory note: buf is a stack array that is allocated on entry, freed on
  * return. No malloc needed because size is fixed at compile time.
  * For variable-size buffers we would use malloc() and always check the
  * return value for NULL before use 
